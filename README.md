@@ -4,10 +4,8 @@
 Palak Gupta
 
 # Education-
-Bachelor of Technology (B.Tech) – Computer Science Engineering (Artificial Intelligence & Machine Learning)
-
-# Institution-
-VIT BHOPAL University
+Bachelor of Technology (B.Tech) from VIT BHOPAL University
+Branch – Computer Science Engineering (Artificial Intelligence & Machine Learning)
 
 # Duration-
 2025 – 2029
